@@ -14,7 +14,8 @@
     "preversion": "npm run build && npm run lint && npm run test",
     "pretest": "npx ropm copy",
     "test": "nyc mocha",
-    "watch": "rimraf out && tsc --watch"
+    "watch": "rimraf out && tsc --watch",
+    "package": "npm run build && npm pack"
   },
   "author": "",
   "license": "MIT",
